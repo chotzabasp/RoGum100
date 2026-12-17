@@ -4011,3 +4011,15 @@ ul.post-announce-note.party-add-rules .party-add-keep{white-space:nowrap} /* ว
 #view-home #mrHistoryList .mr-it-cell .mr-it-avg,
 #view-home #mrHistoryList .mr-it-cell.profit small,
 #view-home #mrHistoryList .mr-it-cell.profit .mr-profit-sale-note{line-height:1.4}
+
+/* ย้ายไป gumboss.com: ป้ายในหน้ายอดนักฟาร์ม/จับเวลาบอส + เนื้อหาหน้าต่างแจ้ง (17 ธ.ค. 2569) */
+.gumboss-notice{display:flex;align-items:center;justify-content:space-between;gap:.75rem 1rem;flex-wrap:wrap;margin:0 0 1rem;padding:.8rem 1rem;border:1px solid rgba(246,200,95,.5);border-radius:14px;background:linear-gradient(135deg,rgba(84,67,31,.55),rgba(29,32,48,.85));color:var(--text)}
+.gumboss-notice-text{display:flex;flex-direction:column;gap:.2rem;min-width:0;flex:1 1 320px;font-size:.84rem;line-height:1.55}
+.gumboss-notice-text b{font-size:.95rem;color:#ffe2a6}
+.gumboss-notice-text a{color:#ffd27a;text-decoration:underline;text-underline-offset:2px}
+.gumboss-notice-text span{color:var(--text-dim)}
+.gumboss-notice-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.gumboss-notice-actions .btn{text-decoration:none;white-space:nowrap}
+.gumboss-popup-body{display:block;margin-top:.55rem}
+.gumboss-popup-body a{color:var(--accent,#79a7ff);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:640px){.gumboss-notice-actions{width:100%}.gumboss-notice-actions .btn{flex:1;text-align:center}}

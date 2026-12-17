@@ -7778,12 +7778,30 @@
       b.classList.toggle('active', b.dataset.page===page);
     });
     scrollRailToActive(page);
+    maybeShowGumbossNotice(page);
     var wantHash = hashForPage(page);
     if(location.hash.slice(1) !== wantHash){
       // หน้าเดียวกันแต่ลิงก์สะกดแบบเก่า (#home) = แก้ URL ทับ ไม่เพิ่มประวัติ back ซ้ำ
       if(pageFromHash() === page) history.replaceState({ page:page }, '', '#'+wantHash);
       else history.pushState({ page:page }, '', '#'+wantHash);
     }
+  }
+  // ย้ายไป gumboss.com (ผู้ใช้สั่ง 17 ธ.ค. 2569): สมาชิกที่เปิดหน้ายอดนักฟาร์ม/จับเวลาบอส เห็นหน้าต่างแจ้งวันละครั้ง
+  // (ผู้เยี่ยมชมไม่ได้สิทธิ์วันใช้งานฟรี จึงไม่ขึ้นหน้าต่าง แต่ยังเห็นป้ายในหน้า) · แจ้งไปเรื่อยๆ ไม่มีวันหมด
+  var GUMBOSS_URL = 'https://gumboss.com/', GUMBOSS_FB_URL = 'https://www.facebook.com/rogumboss/';
+  function maybeShowGumbossNotice(page){
+    if(page !== 'farm' && page !== 'timers') return;
+    if(!App.session || !App.session.id || App.isGuest) return;
+    var key = 'gum100_gumboss_notice_' + App.session.id;
+    var today = new Date().toLocaleDateString('en-CA', { timeZone:'Asia/Bangkok' });
+    try{ if(localStorage.getItem(key) === today) return; localStorage.setItem(key, today); }catch(e){}
+    showConfirm('<span class="buy-confirm-title">ย้ายไปเว็บใหม่ gumboss.com แล้ว</span>'+
+      '<span class="gumboss-popup-body">จับเวลาบอสและบันทึกยอดฟาร์มย้ายไปอยู่ที่ <b>gumboss.com</b> แล้ว '+
+      'หน้านี้ใน Gum100 ยังใช้ได้ แต่จะไม่มีการอัปเดตหรือแก้ไขเพิ่มแล้ว</span>'+
+      '<span class="gumboss-popup-body"><b>สมาชิก Gum100 รับวันใช้งานเว็บใหม่ฟรี</b> ทัก '+
+      '<a href="'+GUMBOSS_FB_URL+'" target="_blank" rel="noopener noreferrer">เพจ Facebook</a> พร้อมแจ้งชื่อผู้ใช้ (username) ของคุณ</span>',
+      function(){ window.open(GUMBOSS_URL, '_blank', 'noopener'); }, null,
+      { ok:'ไปเว็บ gumboss.com', cancel:'ปิด', wait:true });
   }
   // ปุ่ม back/forward ของเบราว์เซอร์: เปลี่ยนหน้าในแอพตาม hash ที่ browser พาไป (ไม่ push ซ้ำ เพราะ hash ตรงกันแล้ว)
   window.addEventListener('popstate', function(){

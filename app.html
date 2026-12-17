@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <!-- สไตล์อยู่ที่ assets/app.css — แก้ไฟล์นั้นแล้วเปลี่ยนเลข v ข้างล่างทุกครั้ง (กันผู้ใช้ได้ไฟล์เก่าค้างในเครื่อง) -->
-<link rel="stylesheet" href="assets/app.css?v=20261101-noslotcap">
+<link rel="stylesheet" href="assets/app.css?v=20261217-gumboss">
 
 <!-- ===================== AUTH MODAL (เข้าสู่ระบบ/สมัครสมาชิก) ===================== -->
 <!-- โชว์ทับหน้าแอพเสมอ ไม่ว่าจะกำลังดูแบบผู้เยี่ยมชม (guest) หรือไม่ก็ตาม -->
@@ -82,7 +82,7 @@
 <div id="appScreen">
   <nav class="rail">
     <div class="rail-brand">
-      <a class="rail-logo-fb" href="https://www.facebook.com/rogum100/" target="_blank" rel="noopener noreferrer" title="สอบถาม - แจ้งปัญหา ที่เพจ Facebook">
+      <a class="rail-logo-fb" href="https://www.facebook.com/rogumboss/" target="_blank" rel="noopener noreferrer" title="สอบถาม - แจ้งปัญหา ที่เพจ Facebook">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1 .5-2 2-2h2V1h-3c-3 0-5 2-5 5v3H7v4h3v8"/></svg><span>สอบถาม - แจ้งปัญหา</span>
       </a>
     </div>
@@ -356,6 +356,17 @@
           </div>
         </div>
       </div>
+      <!-- ย้ายไป gumboss.com (ผู้ใช้สั่ง 17 ธ.ค. 2569): หน้านี้ยังใช้ได้แต่ไม่อัปเดตแล้ว · สมาชิกทักเพจรับวันใช้งานเว็บใหม่ -->
+      <div class="gumboss-notice" role="note" data-gumboss-notice="farm">
+        <div class="gumboss-notice-text">
+          <b>ย้ายไปเว็บใหม่ <a href="https://gumboss.com/" target="_blank" rel="noopener noreferrer">gumboss.com</a> แล้ว</b>
+          <span>จับเวลาบอสและบันทึกยอดฟาร์มที่ Gum100 ยังใช้ได้ แต่จะไม่มีการอัปเดตหรือแก้ไขเพิ่มแล้ว · สมาชิก Gum100 ทักเพจพร้อมแจ้งชื่อผู้ใช้ (username) เพื่อรับวันใช้งานเว็บใหม่ฟรี</span>
+        </div>
+        <div class="gumboss-notice-actions">
+          <a class="btn btn-gradient btn-sm" href="https://gumboss.com/" target="_blank" rel="noopener noreferrer">ไปเว็บ gumboss.com</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.facebook.com/rogumboss/" target="_blank" rel="noopener noreferrer">ทักเพจรับวันใช้งาน</a>
+        </div>
+      </div>
       <div class="home-grid">
         <div class="home-left">
           <div class="panel panel-farm-history">
@@ -478,6 +489,17 @@
     </div>
 
     <div class="page-scroll">
+    <!-- ย้ายไป gumboss.com (ผู้ใช้สั่ง 17 ธ.ค. 2569): หน้านี้ยังใช้ได้แต่ไม่อัปเดตแล้ว · สมาชิกทักเพจรับวันใช้งานเว็บใหม่ -->
+    <div class="gumboss-notice" role="note" data-gumboss-notice="timers">
+      <div class="gumboss-notice-text">
+        <b>ย้ายไปเว็บใหม่ <a href="https://gumboss.com/" target="_blank" rel="noopener noreferrer">gumboss.com</a> แล้ว</b>
+        <span>จับเวลาบอสและบันทึกยอดฟาร์มที่ Gum100 ยังใช้ได้ แต่จะไม่มีการอัปเดตหรือแก้ไขเพิ่มแล้ว · สมาชิก Gum100 ทักเพจพร้อมแจ้งชื่อผู้ใช้ (username) เพื่อรับวันใช้งานเว็บใหม่ฟรี</span>
+      </div>
+      <div class="gumboss-notice-actions">
+        <a class="btn btn-gradient btn-sm" href="https://gumboss.com/" target="_blank" rel="noopener noreferrer">ไปเว็บ gumboss.com</a>
+        <a class="btn btn-ghost btn-sm" href="https://www.facebook.com/rogumboss/" target="_blank" rel="noopener noreferrer">ทักเพจรับวันใช้งาน</a>
+      </div>
+    </div>
     <div class="panel party-panel" id="partyPanel">
       <div class="panel-head">
         <h2><span>ปาร์ตี้</span><img class="party-heading-icon" src="assets/party.png" alt="" aria-hidden="true"></h2>
@@ -797,7 +819,7 @@
               <button type="button" class="btn btn-sm settings-package-upgrade" id="stAddServerSlotBtn">+ เพิ่มเซิร์ฟเวอร์</button>
             </div>
           </div>
-          <p class="settings-note">(ถ้าไม่มี Sv.) ติดต่อ <a class="settings-note-link" href="https://www.facebook.com/rogum100/" target="_blank" rel="noopener noreferrer">Admin</a> เพื่อเพิ่มเซิร์ฟเวอร์ที่เล่น</p>
+          <p class="settings-note">(ถ้าไม่มี Sv.) ติดต่อ <a class="settings-note-link" href="https://www.facebook.com/rogumboss/" target="_blank" rel="noopener noreferrer">Admin</a> เพื่อเพิ่มเซิร์ฟเวอร์ที่เล่น</p>
           <div class="server-pick-list" id="stServerList"></div>
           <div class="settings-actions"><button type="button" class="btn btn-primary btn-sm" id="stSaveServers">บันทึกเซิร์ฟเวอร์</button></div>
         </div>
@@ -1074,7 +1096,7 @@
       <button type="button" class="btn btn-ghost" data-forgot-close>ปิด</button>
       <button type="button" class="btn btn-gradient" id="forgotSendBtn">ส่งลิงก์รีเซ็ต</button>
     </div>
-    <p class="forgot-alt">จำอีเมลไม่ได้? <a href="https://www.facebook.com/rogum100/" target="_blank" rel="noopener noreferrer">ติดต่อแอดมินที่เพจ Facebook</a> แจ้ง Username และวันเกิดที่กรอกไว้ตอนสมัคร เพื่อยืนยันว่าเป็นเจ้าของบัญชี</p>
+    <p class="forgot-alt">จำอีเมลไม่ได้? <a href="https://www.facebook.com/rogumboss/" target="_blank" rel="noopener noreferrer">ติดต่อแอดมินที่เพจ Facebook</a> แจ้ง Username และวันเกิดที่กรอกไว้ตอนสมัคร เพื่อยืนยันว่าเป็นเจ้าของบัญชี</p>
   </div>
 </div>
 
@@ -1217,7 +1239,7 @@
   <div class="confirm-backdrop"></div>
   <div class="confirm-box topup-box">
     <h3 class="post-announce-title topup-title">เติมแต้ม</h3>
-    <p class="topup-rate"><span class="topup-rate-copy">1 บาท = 1 แต้ม</span><span class="topup-notice"><span>⚠ ช่วงเวลา 00:00 - 02:00 ระบบล่าช้า ติดต่อ <a class="topup-notice-link" href="https://www.facebook.com/rogum100/" target="_blank" rel="noopener noreferrer">Admin</a> เพจ FB</span></span></p>
+    <p class="topup-rate"><span class="topup-rate-copy">1 บาท = 1 แต้ม</span><span class="topup-notice"><span>⚠ ช่วงเวลา 00:00 - 02:00 ระบบล่าช้า ติดต่อ <a class="topup-notice-link" href="https://www.facebook.com/rogumboss/" target="_blank" rel="noopener noreferrer">Admin</a> เพจ FB</span></span></p>
     <div class="topup-presets" id="topupPresets">
       <button type="button" class="topup-preset-btn" data-amount="50">50 บ</button>
       <button type="button" class="topup-preset-btn" data-amount="100">100 บ</button>
@@ -1285,4 +1307,4 @@
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.1"></script>
 <!-- โค้ดทั้งหมดอยู่ที่ assets/app.js — แก้ไฟล์นั้นแล้วเปลี่ยนเลข v ข้างล่างทุกครั้ง (กันผู้ใช้ได้ไฟล์เก่าค้างในเครื่อง) -->
-<script src="assets/app.js?v=20261101-noslotcap"></script>
+<script src="assets/app.js?v=20261217-gumboss"></script>
